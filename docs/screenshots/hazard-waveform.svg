@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 326" width="940" height="326">
+  <rect width="940" height="326" rx="12" fill="#090d16"/>
+  <rect width="940" height="50" rx="12" fill="#0f1623"/>
+  <line x1="0" y1="50" x2="940" y2="50" stroke="#1f2b42"/>
+  <text x="18" y="30" fill="#e6edf7" font-family="sans-serif" font-size="13" font-weight="700">Logic Analyzer — Static-1 Hazard / Glitch Capture</text>
+  <text x="530" y="30" fill="#fcd34d" font-family="monospace" font-size="11.5">⚠ Glitch detected on F: 1→0→1 (4ns @ t=28ns)</text>
+  <rect x="0" y="56" width="940" height="42" fill="#070a12"/>
+      <line x1="0" y1="98" x2="940" y2="98" stroke="#1f2b42" stroke-width="1"/>
+      <text x="16" y="81" fill="#e6edf7" font-family="monospace" font-size="12" font-weight="600">A</text>
+      <path d="M 130 64 L 910 64" fill="none" stroke="#94a3b8" stroke-width="2.4"/>
+<rect x="0" y="98" width="940" height="42" fill="#0a0f1a"/>
+      <line x1="0" y1="140" x2="940" y2="140" stroke="#1f2b42" stroke-width="1"/>
+      <text x="16" y="123" fill="#e6edf7" font-family="monospace" font-size="12" font-weight="600">B_CLK</text>
+      <path d="M 130 106 L 390 106 L 390 128 L 650 128 L 650 106 L 910 106 L 910 128 L 910 128" fill="none" stroke="#38bdf8" stroke-width="2.4"/>
+<rect x="0" y="140" width="940" height="42" fill="#070a12"/>
+      <line x1="0" y1="182" x2="940" y2="182" stroke="#1f2b42" stroke-width="1"/>
+      <text x="16" y="165" fill="#e6edf7" font-family="monospace" font-size="12" font-weight="600">INV_B</text>
+      <path d="M 130 159 L 182 159 L 182 170 L 442 170 L 442 148 L 702 148 L 702 170 L 910 170" fill="none" stroke="#a78bfa" stroke-width="2.4"/>
+<rect x="0" y="182" width="940" height="42" fill="#0a0f1a"/>
+      <line x1="0" y1="224" x2="940" y2="224" stroke="#1f2b42" stroke-width="1"/>
+      <text x="16" y="207" fill="#e6edf7" font-family="monospace" font-size="12" font-weight="600">AND_AB</text>
+      <path d="M 130 201 L 182 201 L 182 190 L 442 190 L 442 212 L 702 212 L 702 190 L 910 190" fill="none" stroke="#94a3b8" stroke-width="2.4"/>
+<rect x="0" y="224" width="940" height="42" fill="#070a12"/>
+      <line x1="0" y1="266" x2="940" y2="266" stroke="#1f2b42" stroke-width="1"/>
+      <text x="16" y="249" fill="#e6edf7" font-family="monospace" font-size="12" font-weight="600">AND_BC</text>
+      <path d="M 130 243 L 234 243 L 234 254 L 494 254 L 494 232 L 754 232 L 754 254 L 910 254" fill="none" stroke="#94a3b8" stroke-width="2.4"/>
+<rect x="0" y="266" width="940" height="42" fill="#0a0f1a"/>
+      <line x1="0" y1="308" x2="940" y2="308" stroke="#1f2b42" stroke-width="1"/>
+      <text x="16" y="291" fill="#e6edf7" font-family="monospace" font-size="12" font-weight="600">F (OUT)</text>
+      <path d="M 130 285 L 286 285 L 286 274 L 494 274 L 494 296 L 546 296 L 546 274 L 910 274" fill="none" stroke="#10b981" stroke-width="2.4"/><circle cx="494" cy="285" r="6" fill="#f59e0b" stroke="#090d16" stroke-width="1.5"/>
+  <line x1="120" y1="50" x2="120" y2="308" stroke="#1f2b42"/>
+  <text x="130" y="321" fill="#5d6f8e" font-family="monospace" font-size="10">0ns</text>
+  <text x="325" y="321" fill="#5d6f8e" font-family="monospace" font-size="10">15ns</text>
+  <text x="520" y="321" fill="#5d6f8e" font-family="monospace" font-size="10">30ns</text>
+  <text x="715" y="321" fill="#5d6f8e" font-family="monospace" font-size="10">45ns</text>
+  <text x="885" y="321" fill="#5d6f8e" font-family="monospace" font-size="10">60ns</text>
+</svg>

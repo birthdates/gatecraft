@@ -1,0 +1,50 @@
+{
+  "name": "gatecraft",
+  "version": "1.0.0",
+  "description": "Interactive Digital Logic Simulator, Quine-McCluskey Boolean Minimizer, K-Map Visualizer, Static Timing Analyzer & Waveform Studio",
+  "license": "GPL-3.0-only",
+  "type": "module",
+  "bin": {
+    "gatecraft": "./dist-cli/cli/gatecraft.js"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build && npm run build:cli",
+    "build:web": "vite build",
+    "build:cli": "tsc -p tsconfig.cli.json",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "cli": "node ./dist-cli/cli/gatecraft.js"
+  },
+  "dependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "typescript": "^5.7.3",
+    "vite": "^6.0.7",
+    "vitest": "^3.0.4"
+  },
+  "keywords": [
+    "digital-logic",
+    "circuit-simulator",
+    "boolean-algebra",
+    "quine-mccluskey",
+    "karnaugh-map",
+    "static-timing-analysis",
+    "verilog",
+    "vcd",
+    "waveform",
+    "eda"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/birthdates/gatecraft.git"
+  }
+}
